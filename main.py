@@ -2,9 +2,9 @@ import discord
 from discord.ext import commands, tasks
 from mcstatus import JavaServer
 
-DISCORD_TOKEN = "MTQ2NDQyMDI1OTAxMTIzMTg5NQ.GQQ0UW.Zc1Hcx2DV0SNaVYJ9q5tWfrVJusk97nd46M71s"
-MC_SERVER_IP = "c16.play2go.cloud"
-MC_SERVER_PORT = 20023
+DISCORD_TOKEN = "your"
+MC_SERVER_IP = "123"
+MC_SERVER_PORT = 123
 CHANNEL_ID = 1463060154575622308
 
 
